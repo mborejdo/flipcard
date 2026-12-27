@@ -41,8 +41,8 @@ flipkit = { path = "packages/flipkit" }
 png = { version = "0.18", default-features = false }
 gif = { version = "0.14", default-features = false, features = ["std"] }
 color_quant = "2"
-rusty_h264-encoder = "0.17"
-rusty_h264-common = "0.17"
+rusty_h264-encoder = "1.0"
+rusty_h264-common = "1.0"
 mp4 = "0.14"
 bytes = "1"
 
